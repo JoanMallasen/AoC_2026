@@ -1,0 +1,26 @@
+# Advent of Code - Entrega Intermedia
+
+Repositorio con las soluciones desarrolladas por el grupo para los retos de Advent of Code.
+
+---
+
+## Días incluidos y técnicas empleadas
+
+### Día 1 (`/dia01`)
+* **Estructuras de datos:**
+  * **Tabla Hash (`HashTable<int>`):** Implementación propia utilizada como diccionario para mapear cada identificador (`std::string`) con su frecuencia de aparición (`int`), garantizando acceso y actualización en tiempo promedio $O(1)$.
+  * **Lista Enlazada (`ListLinked<std::string>`):** Estructura auxiliar propia empleada para registrar los identificadores únicos durante la lectura del fichero y poder iterar posteriormente sobre todas las claves almacenadas en la tabla hash.
+  * **Pares Clave-Valor (`TableEntry<int>`):** Utilizados para mantener los tres elementos con mayor frecuencia.
+* **Técnicas algorítmicas:**
+  * Conteo de frecuencias mediante búsqueda y actualización dinámica en tabla hash con manejo de excepciones (`std::runtime_error`) para detectar nuevas inserciones.
+  * Selección lineal en una única pasada ($O(N)$) sobre los elementos únicos para calcular los 3 máximos (*Top-3*) sin necesidad de ordenar la colección completa.
+
+### Día 2: Fulminating Farmland (`/dia02`)
+* **Estructuras de datos:**
+  * **Árboles Binarios de Búsqueda Balanceados (`std::map`):** Implementados internamente en C++ como Árboles Rojo-Negro (*Red-Black Trees*). Se emplean dos instancias: `map<char, int>` para asociar cada carácter de color a su posición numérica (`0..5`) y `map<int, int>` para contabilizar las frecuencias disponibles de cada color.
+  * **Cadenas de caracteres (`std::string`):** Para almacenar tanto el patrón cíclico base como la secuencia de instrucciones leída del fichero.
+* **Técnicas algorítmicas:**
+  * *Parte 1:* Simulación directa mediante aritmética modular para calcular distancias cíclicas en un anillo de 6 estados.
+  * *Parte 2:* Estrategia Voraz (*Greedy*) para reorganizar las instrucciones eligiendo en cada iteración el color disponible que maximiza localmente la distancia recorrida por el robot.
+
+---
