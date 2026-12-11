@@ -47,6 +47,29 @@ g++ -std=c++17 "Dia2 - Fulminating Farmland.cpp" -o dia2
 ./dia2        # En Windows: dia2.exe
 ```
 
+## Declaración de USO de IA
 
+============================================================================
+ADVENT OF CODE 2026 - ENTREGA 1/2
+DECLARACIÓN DE AUTORÍA Y USO DE INTELIGENCIA ARTIFICIAL 
+============================================================================ 
+
+Grupo / Integrantes: Joan Mallasén Rodríguez, Álvaro Saiz Puchades, Vicente Santos Calle
+
+¿SE HA UTILIZADO IA EN ESTA ENTREGA? (Marcar una opción): 
+[ ] NO se ha utilizado ninguna herramienta de IA. 
+[X] SÍ se ha utilizado asistencia por IA. 
+ 
+EN CASO AFIRMATIVO: 
+- Herramienta(s) usada(s): Gemini, ChatGPT
+
+- Uso principal: Principalmente hemos empleado la IA para resolver las dudas surgidas sobre el uso de estructuras adecuadas, para saber cuál era la técnica idónea a usar. También se han resuelto algunos errores de sintaxis.
+
+ 
+Declaración (marca la casilla)
+[X] Confirmamos que el código compila sin errores y hemos leído y respetamos 
+    las condiciones del Advent of Code que es encuentran en https://adventofcode.com/2026/about 
+
+    
 
 
