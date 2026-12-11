@@ -24,3 +24,29 @@ Repositorio con las soluciones desarrolladas por el grupo para los retos de Adve
   * *Parte 2:* Estrategia Voraz (*Greedy*) para reorganizar las instrucciones eligiendo en cada iteración el color disponible que maximiza localmente la distancia recorrida por el robot.
 
 ---
+
+## Compilación y Ejecución
+
+No hace falta pasar argumentos por línea de comandos al ejecutar. **Importante:** es imprescindible entrar en la carpeta de cada día antes de ejecutar para que el programa encuentre su fichero `.txt` correspondiente.
+
+### Día 1 (`Day1_Dusty-Shed.cpp`)
+Desde la raíz del repositorio, ejecuta:
+
+```bash
+cd Day1
+g++ -std=c++17 Day1_Dusty-Shed.cpp -o dia1
+./dia1        # En Windows: dia1.exe
+```
+
+### Día 2 (`Dia2 - Fulminating Farmland.cpp`)
+Desde la raíz del repositorio, ejecuta (el nombre del archivo va entre comillas por los espacios):
+
+```bash
+cd Day2
+g++ -std=c++17 "Dia2 - Fulminating Farmland.cpp" -o dia2
+./dia2        # En Windows: dia2.exe
+```
+
+
+
+
