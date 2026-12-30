@@ -23,7 +23,7 @@ Repositorio con las soluciones desarrolladas por el grupo para los retos de Adve
   - *Parte 1:* Simulación directa mediante aritmética modular para calcular distancias cíclicas en un anillo de 6 estados.
   - *Parte 2:* Estrategia Voraz (*Greedy*) para reorganizar las instrucciones eligiendo en cada iteración el color disponible que maximiza localmente la distancia recorrida por el robot.
 
-### Día 6 (`/dia06`)
+### Día 6: Obscured Airfield (`/dia06`)
 - **Estructuras de datos:**
   - **Tabla Hash (`HashTable<int>`):** Implementación propia (`HashTable.h`, tamaño `1009`) para mapear el identificador de cada luz (`std::string`) a un índice entero único (`0..n-1`), gestionando nuevas inserciones mediante captura de `std::runtime_error`.
   - **Grafo no dirigido con listas de adyacencia (`std::vector<std::vector<int>>`):** Representa las conexiones bidireccionales entre luces evitando bucles y aristas duplicadas.
