@@ -6,7 +6,7 @@ Repositorio con las soluciones desarrolladas por el grupo para los retos de Adve
 
 ## Días incluidos y técnicas empleadas
 
-### Día 1 (`/dia01`)
+### Día 1: Dusty Shed (`/dia01`)
 - **Estructuras de datos:**
   - **Tabla Hash (`HashTable<int>`):** Implementación propia utilizada como diccionario para mapear cada identificador (`std::string`) con su frecuencia de aparición (`int`), garantizando acceso y actualización en tiempo promedio $O(1)$.
   - **Lista Enlazada (`ListLinked<std::string>`):** Estructura auxiliar propia empleada para registrar los identificadores únicos durante la lectura del fichero y poder iterar posteriormente sobre todas las claves almacenadas en la tabla hash.
